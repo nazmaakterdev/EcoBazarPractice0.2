@@ -1,0 +1,16 @@
+@media (min-width: 320px) and (max-width:767px){
+.demoCard{
+    width:100%;
+}
+}
+
+@media (min-width: 768px) and (max-width:991px){
+.demoCard{
+    width:50%;
+}
+}
+@media (min-width: 992px) and (max-width:1199px){
+.demoCard{
+    width:25%;
+}
+}
